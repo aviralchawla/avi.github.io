@@ -52,11 +52,7 @@ document.getElementById("cv-link").href = cvUrl;
 <h2>Publications</h2>
 <div class="content publications">
   <div class="pub-entry">
-    <p><strong>A. Chawla</strong>, G. Hall, J. Lovato. "MetaOthello: A Controlled Study of Multiple World Models in Transformers." <em>arXiv:2602.23164</em> (February 2026).</p>
-    <div class="tags">
-      <a href="https://arxiv.org/abs/2602.23164" target="_blank" rel="noopener noreferrer" class="tag">Paper</a>
-      <a href="https://github.com/aviralchawla/metaothello" target="_blank" rel="noopener noreferrer" class="tag">Code</a>
-    </div>
+    <p><strong>A. Chawla</strong>, G. Hall, J. Lovato. "<a href="https://metaothello.github.io" target="_blank" rel="noopener noreferrer">MetaOthello: A Controlled Study of Multiple World Models in Transformers</a>." <em>ICML 2026</em>.</p>
   </div>
   <div class="pub-entry">
     <p>B. Antonczak, M. Fay, <strong>A. Chawla</strong>, G. Rowangould. "Comprehensive and spatially detailed passenger vehicle and truck traffic volume data for the United States estimated by machine learning." <em>Data in Brief</em> 64 (2026) 112451.</p>
