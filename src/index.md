@@ -72,6 +72,10 @@ document.getElementById("cv-link").href = cvUrl;
 <h2>News</h2>
 <div class="content news-list">
   <div class="news-item">
+    <span class="news-date">Jul 2026</span>
+    <span class="news-text">Presented work on MetaOthello at ICML in Seoul for both the main track and Mechanistic Interpretability workshop</span>
+  </div>
+  <div class="news-item">
     <span class="news-date">Jan 2026</span>
     <span class="news-text">Joined the board of the US Northeast Chapter, Complex Systems Society</span>
   </div>
